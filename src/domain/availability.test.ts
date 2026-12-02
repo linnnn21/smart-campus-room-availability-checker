@@ -65,7 +65,9 @@ describe('getBookingError', () => {
 
   it('allows exactly 120 minutes but refuses 121', () => {
     expect(errorFor({ durationMinutes: 120 })).toBeNull()
-    expect(errorFor({ durationMinutes: 121 })).toBe('A booking cannot be longer than 120 minutes.')
+    expect(errorFor({ durationMinutes: 121 })).toBe(
+  'Maximum booking duration is 120 minutes. Please select a duration of 120 minutes or less.',
+)
   })
 
   it('refuses a start before opening time', () => {
