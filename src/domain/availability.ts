@@ -64,7 +64,7 @@ export function getBookingError(
     return 'Please choose a booking duration.'
   }
   if (durationMinutes > MAX_DURATION_MINUTES) {
-    return `A booking cannot be longer than ${MAX_DURATION_MINUTES} minutes.`
+    return `Maximum booking duration is ${MAX_DURATION_MINUTES} minutes. Please select a duration of 120 minutes or less.`
   }
 
   if (!isWithinOpeningHours(startOfDay, durationMinutes)) {

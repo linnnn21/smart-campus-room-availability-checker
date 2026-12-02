@@ -22,8 +22,8 @@ export interface AvailabilityResult {
 const ERROR_PATTERNS: { code: ReasonCode; pattern: RegExp }[] = [
   { code: 'invalid_date', pattern: /valid date/i },
   { code: 'invalid_start_time', pattern: /valid start time/i },
+   { code: 'duration_exceeds_max', pattern: /maximum booking duration/i },
   { code: 'invalid_duration', pattern: /booking duration/i },
-  { code: 'duration_exceeds_max', pattern: /cannot be longer than/i },
   { code: 'outside_opening_hours', pattern: /between .* and/i },
   { code: 'start_time_passed', pattern: /already passed/i },
   { code: 'overlap', pattern: /overlaps/i },
